@@ -1,40 +1,59 @@
 @charset "UTF-8";
 
-/* こだわりポイント */
-
 .recommendation{
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
+
     gap: 60px;
 
-    max-width: 1000px;
+    max-width: 1100px;
     margin: 80px auto;
+    padding: 30px;
 }
 
 .recommendation img{
-    width: 400px;
-    height: 250px;
+    width: 500px;
+    height: 320px;
 
     object-fit: cover;
+
+    border-radius: 10px;
+}
+
+.recommendation.reverse{
+    flex-direction: row-reverse;
 }
 
 .text{
-    width: 350px;
+    width: 400px;
+}
+
+.small-title{
+    color: #BF783A;
+    letter-spacing: 3px;
+    font-size: 14px;
+
+    margin-bottom: 10px;
 }
 
 .text h2{
-    font-size: 56px;
+    font-size: 36px;
     font-weight: normal;
-    line-height: 1.2;
 
     margin-bottom: 20px;
 }
 
 .text p{
-    line-height: 1.8;
+    line-height: 2;
+    margin-bottom: 20px;
 }
 
-.reverse{
-    flex-direction: row-reverse;
+.text ul{
+    padding-left: 20px;
+}
+
+.text li{
+    margin-bottom: 10px;
+    color: #5a4632;
 }
