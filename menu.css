@@ -49,3 +49,40 @@
     font-size: 21px;
     font-weight: normal;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+.menu-section {
+  scroll-margin-top: 90px;
+}
+
+.menu-category-nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 24px 0 36px;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 999px;
+  border: 1px solid #8c6d53;
+  background-color: #ffffff;
+  color: #5a4332;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.category-btn:hover,
+.category-btn.is-active {
+  background-color: #8c6d53;
+  border-color: #8c6d53;
+  color: #ffffff;
+}
