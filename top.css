@@ -117,3 +117,21 @@
 .content-link:hover {
     opacity: 0.8;
 }
+
+.back-top {
+    position: fixed;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #26362F;
+    right: 20px;
+    font-size: 40px;
+    text-decoration: none;
+    bottom: 35px;
+    z-index: 1;
+    border: 3px solid #26362F;
+    border-radius: 50%;
+    background-color: #FBFAF6;
+    width: 64px;
+    height: 64px;
+}
