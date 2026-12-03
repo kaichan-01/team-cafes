@@ -9,8 +9,11 @@
     <link rel="stylesheet" href="menu.css">
 </head>
 
+<!-- ページトップへ戻るボタン -->
+<a href="#top" class="back-to-top" aria-label="ページトップへ戻る">↑ TOP</a>
+
 <body>
-    <!-- ヘッダー -->
+
     <header class="site-header">
         <div class="header-inner">
             <h1 class="logo">モリカフェ</h1>
@@ -20,6 +23,7 @@
                     <li><a href="#" aria-current="page">メニュー</a></li>
                     <li><a href="recommendation.html">こだわり</a></li>
                     <li><a href="guide.html">ご案内</a></li>
+                    <li><a href="recruitment.html">採用情報</a></li>
                 </ul>
             </nav>
         </div>
@@ -30,7 +34,21 @@
         <h2 class="main-title">お品書き</h2>
     </section>
 
-    <main class="content-inner">
+    <nav class="menu-category-nav" aria-label="メニューカテゴリ">
+  <a href="#food" class="category-btn is-active">Food</a>
+  <a href="#drink" class="category-btn">Drink</a>
+  <a href="#sweets" class="category-btn">Sweets</a>
+</nav>
+
+
+
+
+
+
+
+<main class="content-inner">
+
+<section id="food" class="menu-section">
     <h2 class="section-title">Food</h2>
 
     <div class="menu-card">
@@ -97,9 +115,13 @@
          優しい口当たりの卵に、旨味たっぷりの特製トマトソースを贅沢にかけました。<br>
          しっとりジューシーなチキンライスと、まろやかな卵、爽やかなソースの酸味が絶妙に絡み合う自慢のランチメニューです。
         </p>
+
       </div>
     </div>
+</section>
 
+
+<section id="drink" class="menu-section">
     <h2 class="section-title">Drink</h2>
 
      <div class="menu-card">
@@ -133,7 +155,6 @@
         </p>
       </div>
     </div>
-
     <div class="menu-card">
       <div class="menu-card-img">
         <img src="img/a-ru.jpeg" alt="アールグレイ">
@@ -165,7 +186,10 @@
         </p>
       </div>
     </div>
+</section>
 
+
+<section id="sweets" class="menu-section">
     <h2 class="section-title">Sweets</h2>
 
     <div class="menu-card">
@@ -215,10 +239,12 @@
         </p>
       </div>
     </div>
-  </main>
-    
+</section>
 
-    <!-- フッター -->
+  </main>
+
+
+
     <footer class="site-footer">
         <div class="footer-inner">
             <div class="footer-info">
