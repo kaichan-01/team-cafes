@@ -7,9 +7,20 @@
 body {
     color: #26362f;
     background: #fbfaf6;
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", "MS PMincho", serif;
 }
 
-/* ヘッダー */
+.en-title,
+.concept-heading,
+.content-heading,
+.section-title,
+.category-btn,
+.recruitment-eyebrow,
+.footer-copyright {
+    font-family: serif;
+}
+
+
 .site-header {
     padding: 26px 6%;
     border-bottom: 1px solid #dedbd0;
@@ -44,7 +55,7 @@ body {
     border-bottom: 1px solid #26362f;
 }
 
-/* ページタイトル */
+
 .hero-section {
     padding: 60px 20px;
     background: #f1efe5;
@@ -65,7 +76,7 @@ body {
     letter-spacing: 4px;
 }
 
-/* フッター */
+
 .site-footer {
     margin-top: 80px;
     padding: 40px;
@@ -102,7 +113,7 @@ body {
     background: #fbfaf6;
 }
 
-/* ヘッダー */
+
 .site-header {
     padding: 26px 6%;
     border-bottom: 1px solid #dedbd0;
@@ -137,7 +148,7 @@ body {
     border-bottom: 1px solid #26362f;
 }
 
-/* ページタイトル */
+
 .hero-section {
     padding: 60px 20px;
     background: #f1efe5;
@@ -158,7 +169,7 @@ body {
     letter-spacing: 4px;
 }
 
-/* フッター */
+
 .site-footer {
     margin-top: 80px;
     padding: 40px;
