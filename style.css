@@ -4,10 +4,28 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     color: #26362f;
     background: #fbfaf6;
     font-family: "Yu Mincho", "Hiragino Mincho ProN", "MS PMincho", serif;
+}
+
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    background-color: #6b4f3b;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    z-index: 50;
 }
 
 .en-title,
@@ -18,99 +36,6 @@ body {
 .recruitment-eyebrow,
 .footer-copyright {
     font-family: serif;
-}
-
-
-.site-header {
-    padding: 26px 6%;
-    border-bottom: 1px solid #dedbd0;
-}
-
-.header-inner,
-.nav ul,
-.footer-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.logo {
-    font-size: 21px;
-    letter-spacing: 2px;
-}
-
-.nav ul {
-    gap: 48px;
-    list-style: none;
-}
-
-.nav a {
-    color: #26362f;
-    text-decoration: none;
-    padding-bottom: 8px;
-}
-
-.nav a:hover,
-.nav a[aria-current="page"] {
-    border-bottom: 1px solid #26362f;
-}
-
-
-.hero-section {
-    padding: 60px 20px;
-    background: #f1efe5;
-    text-align: center;
-}
-
-.en-title {
-    margin-bottom: 10px;
-    color: #61776b;
-    font-size: 14px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-}
-
-.main-title {
-    font-size: 36px;
-    font-weight: normal;
-    letter-spacing: 4px;
-}
-
-
-.site-footer {
-    margin-top: 80px;
-    padding: 40px;
-    background: #c4763c;
-    color: #ffffff;
-}
-
-.footer-inner {
-    max-width: 1000px;
-    margin: 0 auto;
-    align-items: flex-end;
-}
-
-.footer-info p {
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-.footer-shop-name {
-    margin-bottom: 10px;
-}
-
-.footer-copyright {
-    font-size: 14px;
-}
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-body {
-    color: #26362f;
-    background: #fbfaf6;
 }
 
 
